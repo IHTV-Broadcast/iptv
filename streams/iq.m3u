@@ -82,8 +82,6 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 https://live.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV5.iq@SD",Imam Hussein TV 5 (720p)
 http://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV6.iq@SD",Imam Hussein TV 6 (1080p)
-http://live.imamhossaintv.com/live/ih6.m3u8
 #EXTINF:-1 tvg-id="INews.iq@SD",iNEWS TV (1080p)
 https://live.i-news.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD",Iraq Future (480p)
